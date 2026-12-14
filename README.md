@@ -12,6 +12,10 @@ GASC is a gain-driven adaptive scenario curriculum framework for robust autonomo
 
 Experiments across TD3, SAC, and PPO demonstrate that GASC achieves superior overall task performance and a favorable task-safety balance.
 
+## Framework
+
+![GASC Framework Overview](assets/framework.png)
+
 ## Code
 
 The code will be released soon. Stay tuned!
