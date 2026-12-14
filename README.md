@@ -1,2 +1,23 @@
 # GASC
-GASC: Gain-Driven Adaptive Scenario Curriculum for Robust Autonomous Driving Policy Optimization
+
+## Gain-Driven Adaptive Scenario Curriculum for Robust Autonomous Driving Policy Optimization
+
+**AAAI 2027**
+
+Chenhao Sun, Jie Sun, Da Zhao, Jian Sun*
+
+College of Transportation & Key Laboratory of Road and Traffic Engineering of Ministry of Education, Tongji University
+
+*Corresponding author.
+
+GASC is a gain-driven adaptive scenario curriculum framework for robust autonomous driving policy optimization. It optimizes scenario distributions based on empirical post-training policy improvements through risk-indexed curriculum proposal, shared-baseline utility estimation, and promotion-gated co-evolution.
+
+Experiments across TD3, SAC, and PPO demonstrate that GASC achieves superior overall task performance and a favorable task-safety balance.
+
+## Code
+
+The code will be released soon. Stay tuned!
+
+## Citation
+
+BibTeX citation will be available upon publication.
