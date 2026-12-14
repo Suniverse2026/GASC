@@ -22,4 +22,13 @@ The code will be released soon. Stay tuned!
 
 ## Citation
 
-BibTeX citation will be available upon publication.
+If you find this work useful, please cite:
+
+```bibtex
+@inproceedings{sun2027gasc,
+  title     = {GASC: Gain-Driven Adaptive Scenario Curriculum for Robust Autonomous Driving Policy Optimization},
+  author    = {Sun, Chenhao and Sun, Jie and Zhao, Da and Sun, Jian},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}
+```
